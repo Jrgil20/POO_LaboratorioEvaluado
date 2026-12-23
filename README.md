@@ -67,3 +67,9 @@ La manera recomendada de ejecutar el proyecto es a través de **Apache NetBeans*
 4. Presioná **`F6`** (o clic derecho > **Run**) para iniciar la aplicación gráfica.
 
 Para más detalles sobre la ejecución en terminal o resolución de librerías, consultá la [Guía de Instalación y Ejecución](docs/guia-instalacion-ejecucion.md).
+
+---
+
+## 📄 Licencia
+
+El código propio de este proyecto se distribuye bajo la licencia [MIT](LICENSE). El código de terceros embebido de JCalendar (`Documents/NetBeansProjects/LaboratorioEvaluado/LaboratorioEvaluado/src/com/toedter/`) conserva su licencia original GNU LGPL.
