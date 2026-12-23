@@ -6,13 +6,13 @@ Aplicación desarrollada en **Java** bajo el paradigma de **Programación Orient
 
 ## 📚 Documentación Técnica Detallada
 
-Para una comprensión profunda de cada aspecto del sistema, consultá los módulos de documentación en la carpeta [`docs/`](file:///home/jr_g/Develop/POO_LaboratorioEvaluado/docs):
+Para una comprensión profunda de cada aspecto del sistema, consultá los módulos de documentación en la carpeta [`docs/`](docs):
 
-1. **[Modelo de Dominio y Clases](file:///home/jr_g/Develop/POO_LaboratorioEvaluado/docs/modelo-dominio.md)**  
+1. **[Modelo de Dominio y Clases](docs/modelo-dominio.md)**  
    Diagrama de clases UML (Mermaid), polimorfismo, interfaz `Validaciones`, fórmulas de cálculo de PVP y reglas de negocio.
-2. **[Arquitectura y Diseño MVC](file:///home/jr_g/Develop/POO_LaboratorioEvaluado/docs/arquitectura.md)**  
+2. **[Arquitectura y Diseño MVC](docs/arquitectura.md)**  
    Separación de responsabilidades, componentes de interfaz Swing, flujo de control por eventos y contexto de la versión de consola.
-3. **[Guía de Instalación, Compilación y Ejecución](file:///home/jr_g/Develop/POO_LaboratorioEvaluado/docs/guia-instalacion-ejecucion.md)**  
+3. **[Guía de Instalación, Compilación y Ejecución](docs/guia-instalacion-ejecucion.md)**  
    Requisitos de JDK, instrucciones para abrir y ejecutar en Apache NetBeans, comandos de Apache Ant y solución de problemas comunes.
 
 ---
@@ -66,4 +66,4 @@ La manera recomendada de ejecutar el proyecto es a través de **Apache NetBeans*
    ```
 4. Presioná **`F6`** (o clic derecho > **Run**) para iniciar la aplicación gráfica.
 
-Para más detalles sobre la ejecución en terminal o resolución de librerías, consultá la [Guía de Instalación y Ejecución](file:///home/jr_g/Develop/POO_LaboratorioEvaluado/docs/guia-instalacion-ejecucion.md).
+Para más detalles sobre la ejecución en terminal o resolución de librerías, consultá la [Guía de Instalación y Ejecución](docs/guia-instalacion-ejecucion.md).
