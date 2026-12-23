@@ -37,7 +37,7 @@ Dado que las vistas Swing fueron diseñadas con el **GUI Builder (Matisse)** de 
 4. Seleccionar el proyecto identificado por el ícono de taza de café de Java y hacer clic en **Open Project**.
 5. Para ejecutar la aplicación:
    - Hacer clic derecho sobre el proyecto > **Run** (o presionar `F6`).
-   - O bien, abrir [`LaboratorioEvaluado1.java`](file:///home/jr_g/Develop/POO_LaboratorioEvaluado/Documents/NetBeansProjects/LaboratorioEvaluado/LaboratorioEvaluado/src/laboratorioevaluado1/LaboratorioEvaluado1.java), hacer clic derecho en el editor y seleccionar **Run File** (`Shift + F6`).
+   - O bien, abrir [`LaboratorioEvaluado1.java`](../Documents/NetBeansProjects/LaboratorioEvaluado/LaboratorioEvaluado/src/laboratorioevaluado1/LaboratorioEvaluado1.java), hacer clic derecho en el editor y seleccionar **Run File** (`Shift + F6`).
 
 ---
 

@@ -54,7 +54,7 @@ flowchart TD
 
 ## 2. Flujo de Inicialización y Ejecución
 
-El punto de entrada del sistema moderno es la clase [`LaboratorioEvaluado1.java`](file:///home/jr_g/Develop/POO_LaboratorioEvaluado/Documents/NetBeansProjects/LaboratorioEvaluado/LaboratorioEvaluado/src/laboratorioevaluado1/LaboratorioEvaluado1.java):
+El punto de entrada del sistema moderno es la clase [`LaboratorioEvaluado1.java`](../Documents/NetBeansProjects/LaboratorioEvaluado/LaboratorioEvaluado/src/laboratorioevaluado1/LaboratorioEvaluado1.java):
 
 ```mermaid
 sequenceDiagram
